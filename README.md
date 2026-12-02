@@ -1,0 +1,1 @@
+# Smart-Healthcare-Management-System-for-Rural-Communities
